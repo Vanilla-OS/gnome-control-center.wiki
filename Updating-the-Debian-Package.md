@@ -9,6 +9,7 @@ sudo apt install -y git-buildpackage devscripts
 To pull the latest debian packaging, we will need to pull those changes from the debian repository.  From your local clone of the VanillaOS gnome-control-center repository:
 ```bash
 git remote add salsa https://salsa.debian.org/gnome-team/gnome-control-center.git
+git fetch --all
 ```
 GBP requires that you check out specific branches locally that it uses to compare and build the package.  The two main branches are `upstream/latest` and `pristine-tar`.
 ## 
