@@ -1,4 +1,3 @@
-# Updating the Debian Package
 The build environment for GNOME is going to need specific versions of the related components in order for it to build correctly.  In the case of VanillaOS this should be pulling dependencies from the testing repository, `pico:dev`.  This can be done inside of a container, chroot, or similar mechanism.
 
 ### Install Build Dependencies
