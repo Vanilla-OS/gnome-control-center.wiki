@@ -21,7 +21,7 @@ Now, you will need to merge the upstream debian packaging into the local `main` 
 ```bash
 git merge debian/1%48.1-2 # replace this with the appropriate tag
 ```
-### Applying Patches
+### Apply Patches
 To apply patches, import the patches into the patch queue and then export them.  This will attempt to apply the patches and if successful, create a new commit with the changes.
 ```bash
 gbp pq import
@@ -31,7 +31,7 @@ If the patches do not apply, you will have to manually resolve the issues.  They
 1. The patched change has been merged upstream.  Check where that patch is attempting to be applied and see if the changes already exist.  This happens when debian will pull changes early that haven't been accepted upstream.
 2. Changes in the file that is attempting to be patched are causing the patch to not be able to apply cleanly.  This can be resolved by editing the patch in the patch queue to align with upstream.  (ie. editing patch line numbers or surrounding code that has changed.
 
-### Updating the Changelog
+### Update the Changelog
 The debian changelog includes all the changes from Debian as well as Ubuntu.  Add a changelog entry for the new release
 ```bash
 dch -i
